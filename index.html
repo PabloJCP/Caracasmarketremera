@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visor 3D GLTF</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f0f0;
+    }
+
+    /* Menú de navegación */
+    header {
+      background-color: #222;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #444;
+    }
+
+    /* Visor 3D */
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    model-viewer {
+    width: 100%;
+    max-width: 900px;
+    height: 70vh;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #0734EF;
+    }
+body {
+}
+body {
+}
+body p {
+    background-color: #ED0509;
+    margin-left: 87px;
+    margin-right: 90px;
+}
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      nav a {
+        text-align: center;
+        width: 100%;
+      }
+
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Mi Portfolio 3D</div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#modelos">Modelos</a>
+      <a href="#animaciones">Animaciones</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <model-viewer 
+      src="debwelcome.glb" 
+      alt="Modelo 3D" 
+      camera-controls 
+      auto-rotate 
+      shadow-intensity="1" 
+      ar 
+      ar-modes="webxr scene-viewer quick-look">
+    </model-viewer>
+  </main>
+	<div class="description">
+        <p>Felicitaciones, Carlos, Paola y Sarah, les deseo por este medio todo lo mejor para Debora, es un mundo cruel al que viene pero tiene una hermosa familia, abuelos y un tío que la quiere aunque no este presente para verla, al menos por ahora, les mando este humilde detalle de mi parte, en especial para Deborah con mucho cariño, al menos ella chiquitica se puede entretener viendo este modelo 3d que puede alejar y acercar zoom, moverlo con el dedo o mouse, Sarah claro que se entretetenería un poquito al menos jejeje, pero es un detalle de parte mía que espero les guste y que sepan que esta depositado mucho afecto, mucho amor y bueno, algún día nos veremos personalmente... WELCOME DEBORAH&nbsp;&nbsp;</p>
+</div>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</body>
+</html>
